@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="18" passed="18" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-22T16:33:10 IST" name="Bookstore Api Test case" finished-at="2025-08-22T16:33:17 IST" duration-ms="7554">
+    <groups>
+    </groups>
+    <test started-at="2025-08-22T16:33:10 IST" name="Login Apis" finished-at="2025-08-22T16:33:17 IST" duration-ms="6961">
+      <class name="org.demo.tests.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:org.demo.tests.LoginTest@65b3f4a4]" started-at="2025-08-22T16:33:10 IST" name="setUp" finished-at="2025-08-22T16:33:10 IST" duration-ms="239" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="signupNewUser()[pri:0, instance:org.demo.tests.LoginTest@65b3f4a4]" started-at="2025-08-22T16:33:10 IST" name="signupNewUser" description="verify signing up with a new user" finished-at="2025-08-22T16:33:16 IST" duration-ms="6065" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signupNewUser -->
+        <test-method signature="signupWithExistingUser()[pri:1, instance:org.demo.tests.LoginTest@65b3f4a4]" started-at="2025-08-22T16:33:16 IST" name="signupWithExistingUser" description="verify signing up with existing user throws error" finished-at="2025-08-22T16:33:16 IST" duration-ms="22" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signupWithExistingUser -->
+        <test-method signature="loginWithCorrectEmail()[pri:2, instance:org.demo.tests.LoginTest@65b3f4a4]" started-at="2025-08-22T16:33:16 IST" name="loginWithCorrectEmail" description="verify login successful on by providing valid credentials" finished-at="2025-08-22T16:33:16 IST" duration-ms="303" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithCorrectEmail -->
+        <test-method signature="loginWithIncorrectEmail()[pri:3, instance:org.demo.tests.LoginTest@65b3f4a4]" started-at="2025-08-22T16:33:16 IST" name="loginWithIncorrectEmail" description="Verify login api throws error on providing incorrect email" finished-at="2025-08-22T16:33:16 IST" duration-ms="20" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithIncorrectEmail -->
+        <test-method signature="loginWithIncorrectPassword()[pri:4, instance:org.demo.tests.LoginTest@65b3f4a4]" started-at="2025-08-22T16:33:16 IST" name="loginWithIncorrectPassword" description="Verify login api throws error on providing incorrect password" finished-at="2025-08-22T16:33:17 IST" duration-ms="265" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithIncorrectPassword -->
+      </class> <!-- org.demo.tests.LoginTest -->
+    </test> <!-- Login Apis -->
+    <test started-at="2025-08-22T16:33:17 IST" name="BookStore Apis" finished-at="2025-08-22T16:33:17 IST" duration-ms="541">
+      <class name="org.demo.tests.BookTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="setUp" finished-at="2025-08-22T16:33:17 IST" duration-ms="268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="createNewBook()[pri:0, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="createNewBook" description="Verify new book created" finished-at="2025-08-22T16:33:17 IST" duration-ms="31" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createNewBook -->
+        <test-method signature="createBookWithInvalidToken()[pri:1, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="createBookWithInvalidToken" description="Verify create book throws error on providing invalid token" finished-at="2025-08-22T16:33:17 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createBookWithInvalidToken -->
+        <test-method signature="GetBookByValidId()[pri:2, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="GetBookByValidId" description="Verify with valid id book details is retrieved" finished-at="2025-08-22T16:33:17 IST" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GetBookByValidId -->
+        <test-method signature="GetBookByNonExistingId()[pri:3, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="GetBookByNonExistingId" description="Verify get book api throws error, when non existing id provided" finished-at="2025-08-22T16:33:17 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GetBookByNonExistingId -->
+        <test-method signature="GetBookByInvalidToken()[pri:4, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="GetBookByInvalidToken" description="Verify get book api throws error on providing invalid token" finished-at="2025-08-22T16:33:17 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GetBookByInvalidToken -->
+        <test-method signature="updateBookByValidId()[pri:5, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="updateBookByValidId" description="Verify with valid id book details is updated" finished-at="2025-08-22T16:33:17 IST" duration-ms="32" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateBookByValidId -->
+        <test-method signature="updateBookByNonExistingBookId()[pri:6, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="updateBookByNonExistingBookId" description="Verify update book api throws error, when non existing id provided" finished-at="2025-08-22T16:33:17 IST" duration-ms="21" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateBookByNonExistingBookId -->
+        <test-method signature="updateBookWithInvalidToken()[pri:7, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="updateBookWithInvalidToken" description="Verify update book throws error on providing invalid token" finished-at="2025-08-22T16:33:17 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- updateBookWithInvalidToken -->
+        <test-method signature="DeleteBookByValidId()[pri:8, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="DeleteBookByValidId" description="Verify with valid id, book details is deleted" finished-at="2025-08-22T16:33:17 IST" duration-ms="15" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteBookByValidId -->
+        <test-method signature="DeleteBookByNonExistingId()[pri:9, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="DeleteBookByNonExistingId" description="Verify delete book api throws error, when non existing id provided" finished-at="2025-08-22T16:33:17 IST" duration-ms="17" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteBookByNonExistingId -->
+        <test-method signature="DeleteBookWithInvalidToken()[pri:10, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="DeleteBookWithInvalidToken" description="Verify delete book api throws error on providing invalid token" finished-at="2025-08-22T16:33:17 IST" duration-ms="25" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteBookWithInvalidToken -->
+        <test-method signature="GetAllBooks()[pri:11, instance:org.demo.tests.BookTest@77eca502]" started-at="2025-08-22T16:33:17 IST" name="GetAllBooks" description="Verify all book details is retrieved" finished-at="2025-08-22T16:33:17 IST" duration-ms="27" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- GetAllBooks -->
+      </class> <!-- org.demo.tests.BookTest -->
+    </test> <!-- BookStore Apis -->
+    <test started-at="2025-08-22T16:33:17 IST" name="HealthCheck Apis" finished-at="2025-08-22T16:33:17 IST" duration-ms="20">
+      <class name="org.demo.tests.HealthCheckTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:org.demo.tests.HealthCheckTest@73ee04c8]" started-at="2025-08-22T16:33:17 IST" name="setUp" finished-at="2025-08-22T16:33:17 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="checkHealthOFApi()[pri:0, instance:org.demo.tests.HealthCheckTest@73ee04c8]" started-at="2025-08-22T16:33:17 IST" name="checkHealthOFApi" description="Verify Health of the Api" finished-at="2025-08-22T16:33:17 IST" duration-ms="19" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkHealthOFApi -->
+      </class> <!-- org.demo.tests.HealthCheckTest -->
+    </test> <!-- HealthCheck Apis -->
+  </suite> <!-- Bookstore Api Test case -->
+</testng-results>

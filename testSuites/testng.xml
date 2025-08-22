@@ -1,0 +1,17 @@
+<suite name="Bookstore Api Test case" preserve-order="true">
+    <test name="Login Apis">
+        <classes>
+            <class name="org.demo.tests.LoginTest"></class>
+        </classes>
+    </test>
+    <test name="BookStore Apis">
+        <classes>
+            <class name="org.demo.tests.BookTest"></class>
+        </classes>
+    </test>
+    <test name="HealthCheck Apis">
+        <classes>
+            <class name="org.demo.tests.HealthCheckTest"></class>
+        </classes>
+    </test>
+</suite>

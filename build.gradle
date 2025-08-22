@@ -1,0 +1,33 @@
+plugins {
+    id 'java'
+}
+
+group = 'org.demo'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.testng:testng:7.10.2'
+    implementation 'io.rest-assured:rest-assured:5.5.0'
+    implementation 'io.qameta.allure:allure-testng:2.29.1'
+    implementation 'io.qameta.allure:allure-rest-assured:2.20.1'
+    implementation 'com.google.code.gson:gson:2.13.1'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+tasks.register("BookStoreTest", JavaExec) {
+    mainClass = 'org.testng.TestNG'
+    classpath = sourceSets.test.runtimeClasspath
+
+    args = ["./testSuites/testng.xml"]
+
+    doLast {
+        println("Finished running book store api test...")
+    }
+}
